@@ -1,6 +1,6 @@
 WELCOME TO MY PAGE! YOURE PROBALLY HERE FROM PONY TOWN! 
 
-![image](https://github.com/user-attachments/assets/ced52586-894f-43e4-be21-00cfa7b5b7cf)
+![image](https://github.com/user-attachments/assets/2e800fbb-32eb-42a8-b629-873ae5485dbf)
 
 
 PLZPLZPZLPZL CUDDLE ME IF U SEE ME WALKING AROUND!!
@@ -18,7 +18,7 @@ IM MOSTLY IN THESE AREAS-
 💬- I RLLY WANT TO TALK! I RARELY PUT THIS ON THO...
 🎭- IN HAVE THIS ON 90% OF THE TIME, IT JUST MEANS I RLLY WANNA ROLEPLAY AS THE CHARACTERS INSTEAD OF JST ME!
 
-![image](https://github.com/user-attachments/assets/da93955e-bf8a-45ec-a38f-b28d621c487d)
+![image](https://github.com/user-attachments/assets/7778948e-515b-4ad2-a6d1-95b044330a91)
 
 
 
