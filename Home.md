@@ -1,6 +1,6 @@
 WELCOME TO MY PAGE! YOURE PROBALLY HERE FROM PONY TOWN! 
 
-![image](https://github.com/user-attachments/assets/2e800fbb-32eb-42a8-b629-873ae5485dbf)
+![image](https://github.com/user-attachments/assets/b5ea40ff-82cd-40c9-a93d-203cb8568c05)
 
 
 PLZPLZPZLPZL CUDDLE ME IF U SEE ME WALKING AROUND!!
